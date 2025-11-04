@@ -1,7 +1,7 @@
 import argparse
 import os
 from PIL import Image
-from cube.render import render_face
+from equi2cube.render import render_face
 
 def main():
     parser = argparse.ArgumentParser(description="Cubemap renderer")
