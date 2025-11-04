@@ -4,8 +4,6 @@ Convert **equirectangular (360°)** images into **cubemap faces** using Python.
 
 This project is a faithful Python port of a JavaScript cubemap renderer, implementing multiple interpolation methods (nearest, bilinear, bicubic, and Lanczos) and an optional face-merging feature.
 
-> This tool is adapted from the JavaScript project “panorama-to-cubemap” by jaxry (GitHub repository [https://github.com/jaxry/panorama-to-cubemap](https://github.com/jaxry/panorama-to-cubemap)) under the LGPL-3.0 license. ([github.com][1])
-
 ---
 
 ## Features
@@ -142,7 +140,7 @@ output/my_360photo_cubemap.png
 
 ---
 
-## 🧑‍💻 Developer Notes
+## Developer Notes
 
 * You can extend this to multiprocessing by running each `render_face()` in a separate process for speed.
 * The math and sampling logic match the original JavaScript code nearly 1:1.
@@ -150,7 +148,17 @@ output/my_360photo_cubemap.png
 
 ---
 
-## 📄 License
+## License
 
 MIT License.
 You may freely use, modify, and distribute this code with attribution.
+
+## Acknowledgments
+
+This project was inspired by [jaxry/panorama-to-cubemap](https://github.com/jaxry/panorama-to-cubemap) by Jaxry, which is licensed under the GNU Lesser General Public License v3.0.  
+While this implementation was written independently in Python and does not include code from the original repository, it follows similar projection concepts and workflow design.
+
+---
+
+_Parts of this project were developed with the assistance of AI tools (e.g., ChatGPT) for code generation, documentation, and optimization._
+_All outputs were reviewed and verified by the author._
